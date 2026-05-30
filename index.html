@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>오늘의 운세 상점</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="top">
+        <p class="eyebrow">Daily Fortune</p>
+        <h1>오늘의 운세 상점</h1>
+        <p class="intro">이름과 생일만 넣으면 오늘 하루의 분위기, 행운 아이템, 몰래 해볼 미션을 골라드립니다.</p>
+      </section>
+
+      <section class="panel input-panel" aria-label="fortune form">
+        <label>
+          이름 또는 닉네임
+          <input id="nameInput" type="text" maxlength="12" placeholder="예: 지훈" autocomplete="name" />
+        </label>
+
+        <label>
+          생일
+          <input id="birthInput" type="date" />
+        </label>
+
+        <button id="drawBtn" type="button">운세 뽑기</button>
+      </section>
+
+      <section id="resultCard" class="panel result" hidden aria-live="polite">
+        <div class="result-head">
+          <div>
+            <p id="resultDate" class="eyebrow">TODAY</p>
+            <h2 id="fortuneTitle">행운이 도착했어요</h2>
+          </div>
+          <div id="scoreBadge" class="score-badge">88</div>
+        </div>
+
+        <p id="fortuneText" class="fortune-text"></p>
+
+        <div class="grid">
+          <article>
+            <span>행운 색</span>
+            <strong id="luckyColor"></strong>
+          </article>
+          <article>
+            <span>행운 숫자</span>
+            <strong id="luckyNumber"></strong>
+          </article>
+          <article>
+            <span>찰떡 궁합</span>
+            <strong id="matchSign"></strong>
+          </article>
+          <article>
+            <span>주의할 것</span>
+            <strong id="watchOut"></strong>
+          </article>
+        </div>
+
+        <div class="mission">
+          <span>비밀 행운 미션</span>
+          <p id="missionText"></p>
+        </div>
+
+        <div class="actions">
+          <button id="copyBtn" type="button">결과 복사</button>
+          <button id="againBtn" type="button" class="ghost">다시 보기</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
